@@ -1,0 +1,2 @@
+[console_scripts]
+blue_image_publisher = blue_image_publisher.blue_image_publisher:main
