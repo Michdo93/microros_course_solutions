@@ -18,7 +18,7 @@ class ImageProcessor(Node):
             10)
 
         # Publishers
-        self.pub_raw = self.create_publisher(Image, '/camera/processed/image/raw', 10)
+        self.pub_raw = self.create_publisher(Image, '/camera/processed/image', 10)
         self.pub_compressed = self.create_publisher(CompressedImage, '/camera/processed/image/compressed', 10)
 
         # CV Bridge
