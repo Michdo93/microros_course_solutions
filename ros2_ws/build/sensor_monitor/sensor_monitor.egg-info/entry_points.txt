@@ -1,0 +1,2 @@
+[console_scripts]
+sensor_monitor_node = sensor_monitor.sensor_monitor_node:main

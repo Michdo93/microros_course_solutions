@@ -1,0 +1,2 @@
+[console_scripts]
+battery_estimator_node = battery_estimator.battery_estimator_node:main

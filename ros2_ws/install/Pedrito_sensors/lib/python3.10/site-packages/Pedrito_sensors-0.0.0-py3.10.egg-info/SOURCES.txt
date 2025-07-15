@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+../../build/Pedrito_sensors/Pedrito_sensors.egg-info/PKG-INFO
+../../build/Pedrito_sensors/Pedrito_sensors.egg-info/SOURCES.txt
+../../build/Pedrito_sensors/Pedrito_sensors.egg-info/dependency_links.txt
+../../build/Pedrito_sensors/Pedrito_sensors.egg-info/requires.txt
+../../build/Pedrito_sensors/Pedrito_sensors.egg-info/top_level.txt
+../../build/Pedrito_sensors/Pedrito_sensors.egg-info/zip-safe
+Pedrito_sensors/__init__.py
+Pedrito_sensors/sensor_monitor.py
+resource/Pedrito_sensors
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

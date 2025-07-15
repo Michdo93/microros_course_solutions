@@ -1,0 +1,2 @@
+[console_scripts]
+stop_motors_client = stop_motors_client.stop_motors_client:main
