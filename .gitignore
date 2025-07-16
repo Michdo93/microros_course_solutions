@@ -37,6 +37,7 @@ Thumbs.db
 
 # Applications
 *.app
+*.exe
 *.war
 
 # Large media files
@@ -47,3 +48,4 @@ Thumbs.db
 *.mov
 *.wmv
 
+!excecutables/**/*.exe
