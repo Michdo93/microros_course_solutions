@@ -15,7 +15,7 @@ class RawBlueImagePublisher(Node):
         self.timer = self.create_timer(0.1, self.timer_callback)
         self.bridge = CvBridge()
 
-        self.get_logger().info('Publishing raw blue image on /test/image/raw')
+        self.get_logger().info('Publishing the raw blue image on /test/image/raw')
 
         self.counter = 0
 
