@@ -2,13 +2,15 @@
 
 import rclpy
 from rclpy.node import Node
-from sensor_msgs.msg import CompressedImage, BatteryState
+from sensor_msgs.msg import Image,CompressedImage, BatteryState
 from std_msgs.msg import Float32
 from cv_bridge import CvBridge
 import numpy as np
 import cv2
 import time
 from collections import deque
+import matplotlib
+matplotlib.use('Agg')  # important for headless Docker
 import matplotlib.pyplot as plt
 
 class SensorInterfaceNode(Node):
@@ -19,6 +21,7 @@ class SensorInterfaceNode(Node):
         self.create_subscription(Float32, '/pedrito/distance_front', self.distance_callback, 10)
         self.create_subscription(BatteryState, '/pedrito/battery_soc_estimate', self.battery_callback, 10)
 
+        self.pub_raw_composite = self.create_publisher(Image, '/pedrito/interface/image', 10)
         self.pub_composite = self.create_publisher(CompressedImage, '/pedrito/interface/image/compressed', 10)
 
         self.bridge = CvBridge()
@@ -63,6 +66,10 @@ class SensorInterfaceNode(Node):
                 soc = self.latest_battery.percentage * 100
                 cv2.putText(canvas, f'Battery SOC: {soc:.1f}%', (10, y_base + 30),
                             cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 0, 0), 2)
+
+            raw_msg = self.bridge.cv2_to_imgmsg(canvas, encoding='bgr8')
+            raw_msg.header.stamp = self.get_clock().now().to_msg()
+            self.pub_raw_composite.publish(raw_msg)
 
             success, encoded = cv2.imencode('.jpg', canvas)
             if success:
@@ -116,4 +123,3 @@ def main(args=None):
     rclpy.spin(node)
     node.destroy_node()
     rclpy.shutdown()
-
