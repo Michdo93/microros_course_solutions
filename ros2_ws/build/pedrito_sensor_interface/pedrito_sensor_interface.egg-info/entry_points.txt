@@ -1,0 +1,2 @@
+[console_scripts]
+sensor_interface_node = pedrito_sensor_interface.sensor_interface_node:main

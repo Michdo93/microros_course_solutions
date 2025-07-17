@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/pedrito_sensor_interface/pedrito_sensor_interface.egg-info/PKG-INFO
+../../build/pedrito_sensor_interface/pedrito_sensor_interface.egg-info/SOURCES.txt
+../../build/pedrito_sensor_interface/pedrito_sensor_interface.egg-info/dependency_links.txt
+../../build/pedrito_sensor_interface/pedrito_sensor_interface.egg-info/entry_points.txt
+../../build/pedrito_sensor_interface/pedrito_sensor_interface.egg-info/requires.txt
+../../build/pedrito_sensor_interface/pedrito_sensor_interface.egg-info/top_level.txt
+../../build/pedrito_sensor_interface/pedrito_sensor_interface.egg-info/zip-safe
+pedrito_sensor_interface/__init__.py
+pedrito_sensor_interface/sensor_interface_node.py
+resource/pedrito_sensor_interface
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
