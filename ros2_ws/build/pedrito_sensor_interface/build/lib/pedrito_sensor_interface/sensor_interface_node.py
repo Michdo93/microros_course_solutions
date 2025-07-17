@@ -40,7 +40,7 @@ class SensorInterfaceNode(Node):
         self.current_history.append(msg.current)
         self.time_history.append(time.time())
 
-    def image_callback(self, msg: Image):
+    def image_callback(self, msg: CompressedImage):
         try:
             cv_image = self.bridge.compressed_imgmsg_to_cv2(msg, desired_encoding='bgr8')
             cv_image = cv2.flip(cv_image, -1)
