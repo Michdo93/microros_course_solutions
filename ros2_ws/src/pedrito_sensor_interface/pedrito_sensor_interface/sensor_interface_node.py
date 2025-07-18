@@ -103,7 +103,7 @@ class SensorInterfaceNode(Node):
 
         ax2 = ax1.twinx()
         ax2.set_ylabel('Current (mA)', color='green', fontsize=8)
-        ax2.set_ylim(0, 1200)
+        ax2.set_ylim(0, 1.2)
         ax2.plot(times, currents, color='green', linewidth=1)
         ax2.tick_params(axis='y', labelcolor='green', labelsize=7)
 
